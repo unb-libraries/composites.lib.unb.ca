@@ -25,3 +25,7 @@ cropperjs:
   css:
     theme:
       https://unpkg.com/cropperjs@1.5.13/dist/cropper.css: { type: external }
+  dependencies:
+    - core/drupal
+    - core/jquery
+    - core/once

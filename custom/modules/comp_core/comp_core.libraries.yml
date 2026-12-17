@@ -9,4 +9,6 @@ absent-on-click:
   js:
     js/absent-on-click.js: {}
   dependencies:
+    - core/drupal
     - core/jquery
+    - core/once
